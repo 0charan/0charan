@@ -6,8 +6,8 @@ I build software and explore AI through practical projects.
 
 <table>
   <tr>
-    <td width="33%"><h3><a href="https://github.com/0charan/DL_CASESTUDY">Deep Learning Case Study</a></h3><p>A focused case study in deep learning.</p></td>
-    <td width="33%"><h3><a href="https://github.com/0charan/fsd_project">FSD Project</a></h3><p>A web development project.</p></td>
-    <td width="33%"><h3><a href="https://github.com/0charan/chess">Chess</a></h3><p>A chess project built with Python.</p></td>
+    <td width="33%"><h3><a href="https://github.com/0charan/craft-cataloger">Craft Cataloger</a></h3><p>Recognizes Indian handicrafts in product photos with a fine-tuned ResNet18; 86.5% test accuracy across eight craft classes.</p></td>
+    <td width="33%"><h3><a href="https://github.com/0charan/campuspulse">CampusPulse</a></h3><p>College events portal with registration, QR check-in, points, and leaderboards.</p></td>
+    <td width="33%"><h3><a href="https://github.com/0charan/chess-ai">Chess AI</a></h3><p>Interactive Python chess game with legal-move highlighting and a minimax-based opponent.</p></td>
   </tr>
 </table>
